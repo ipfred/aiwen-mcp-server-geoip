@@ -1,4 +1,5 @@
 # 埃文IP定位 MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/ipfred/aiwen-mcp-server-geoip)](https://archestra.ai/mcp-catalog/ipfred__aiwen-mcp-server-geoip)
 
 ## 介绍
 [埃文科技](https://www.ipplus360.com/) 是全球IP地址高精准实时定位技术领航者 全球网络空间地图大数据服务提供商
